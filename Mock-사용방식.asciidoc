@@ -12,7 +12,7 @@ Mockito의 접근방식은 stub, run, assert가 주된 흐름입니다. 두 차�
 
 저도 이전에는 대부분의 상황에 상태검증이 더 좋다는 생각이 강했으나, 점점 두 가지의 방식은 젓가락과 포크처럼 모두 다 들고 다니면 다 잘 쓴만한 곳이 있어서 그때그때 고민해야한다는, 좀 두리뭉실한 입장으로 바뀌었습니다. 특히 mock이나 테스트 대상객체가 return type이 void일 경우에는 상태검증을 하지 않으면 검증조건이 실제 코드와 좀 거리가 멀어지는 '뒷문 검증'이 되기 쉬워집니다.
 
- 결국 테스트의 초점을 어디에 두는냐에 따라서 전략은 달라지는데,  테스트 대상 객체에서 mock에다 값을 잘 전달했는지에 초점을 맞춘다면 reuturn value에 대한 assert없이 verify하는 상태검증만 하는 것이 초점이 명확해 지지 않나 합니다.
+결국 테스트의 초점을 어디에 두는냐에 따라서 전략은 달라집니다. 예를 들면 테스트 대상 객체에서 mock에다 값을 잘 전달했는지에 초점을 맞춘다면 reuturn value에 대한 assert없이 verify하는 상태검증만 하는 것이 초점이 명확해집니다.
 
 아래 예제에 코드에 너무 로직이 없어서 약간 수정을 했는데, service 객체에 선언된 두번째,세번째 파라미터인 page와 PageSize 를 곱해서 해서 repository 클래스에 넘긴다고 하면
 
@@ -60,7 +60,7 @@ List<ScheduleManagement> actualList = service.getScheduleList(1, 4, 10);
 assertEquals(expectList, actualList);
 
 }
----
+----
 
 만약 그런데 repository에서 빈 list를 return할 때 특별한 처리 로직이 있다면, 또 다른 검증방식을 생각해야겠습니다.
 
