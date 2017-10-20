@@ -21,12 +21,12 @@
 한 10년전?
 - Rich Domain이 논의의 중심
 	- Active Record + Domain Logic
-	- Spring의 @Configurable, Sng ROO
+	- Spring의 @Configurable, Spring ROO
 - 어떻게 해야할지 모르겠다.
 	- 좋은 사상 같은데, 구체적인 예제가 없어
 - 의구심
 	- 과연 실용적인가? 과연 Java에 어울리는가?
-- Model객체에 조금씩 로직을 담는 정도로만..
+- 실무에서는 Model객체에 조금씩 로직을 담는 정도로만 적용해 봄
 
 ---
 
