@@ -17,6 +17,7 @@ http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-046j-in
 http://www.podbean.com/podcast-detail-episode/342059/episode-19-keynote----50-in-50[http://www.podbean.com/podcast-detail-episode/342059/episode-19-keynote----50-in-50]
 
 == 공짜 컴퓨터 책
+* http://goalkicker.com/JavaBook/
 * http://freecomputerbooks.com/[http://freecomputerbooks.com/]
 * http://resrc.io/list/10/list-of-free-programming-books/[http://resrc.io/list/10/list-of-free-programming-books/]
 * http://www.freetechbooks.com/index.php[http://www.freetechbooks.com/index.php]
@@ -29,23 +30,14 @@ http://www.podbean.com/podcast-detail-episode/342059/episode-19-keynote----50-in
 * http://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-042j-mathematics-for-computer-science-fall-2005/readings/  
 
 == 코드 검색
-
-http://www.google.com/codesearch[http://www.google.com/codesearch]
-
-http://www.krugle.com/[http://www.krugle.com/]
-
-http://koders.com/[http://koders.com/]
-
-http://codase.com/[http://codase.com/]
-
-http://www.apifinder.com/[http://www.apifinder.com/]
-
-http://www.digibarn.com/collections/posters/tongues/tongues.jpg[http://www.digibarn.com/collections/posters/tongues/tongues.jpg]
+* http://www.google.com/codesearch[http://www.google.com/codesearch]
+* http://www.krugle.com/[http://www.krugle.com/]
+* http://koders.com/[http://koders.com/]
+* http://codase.com/[http://codase.com/]
+* http://www.apifinder.com/[http://www.apifinder.com/]
+* http://www.digibarn.com/collections/posters/tongues/tongues.jpg[http://www.digibarn.com/collections/posters/tongues/tongues.jpg]
 
 == 코드강조
-
-http://code.code2design.com/[http://code.code2design.com/]
-
-http://gyuha.tistory.com/193[syntaxhighlighter를 tistory에 설치 하는 방법]
-
-http://bluenlive.net/194
+* http://code.code2design.com/[http://code.code2design.com/]
+* http://gyuha.tistory.com/193[syntaxhighlighter를 tistory에 설치 하는 방법]
+* http://bluenlive.net/194
