@@ -1,4 +1,44 @@
 
+## 2020
+- [Spring Batch](https://github.com/spring-projects/spring-batch/pull/3682)
+
+## 2019
+- [spring-data-jdbc](https://github.com/spring-projects/spring-data-jdbc/pull/146)
+- [kotlin-web-site](https://github.com/JetBrains/kotlin-web-site/pull/1346)
+- [Flexmark-java](https://github.com/vsch/flexmark-java/pull/310)
+- [spring-framework](https://github.com/spring-projects/spring-framework/pull/22254)
+- [micronaut-spring](https://github.com/micronaut-projects/micronaut-spring/pull/24)
+
+https://github.com/navermaps/maps.js
+
+
+## 2018
+- [openjdk-build](https://github.com/AdoptOpenJDK/openjdk-build/pull/795)
+- [java-diff-utils](https://github.com/wumpz/java-diff-utils/pull/25 )
+- [struts](https://github.com/apache/struts/pull/241)
+
+## 2017
+- [perfect-scrollbar](https://github.com/utatti/perfect-scrollbar/pull/709 )
+
+## 2016
+- [tui.editor](https://github.com/nhnent/tui.editor/pull/5)
+- [spring-framework](https://github.com/spring-projects/spring-framework/pull/1065)
+- [spring-framework](https://github.com/spring-projects/spring-framework/pull/1075)
+
+## 2014
+- [spring-batch](https://github.com/spring-projects/spring-batch/pull/277)
+- [tzdata](https://github.com/eggert/tz/pull/9)
+
+## 2013
+- [spring-batch](https://github.com/spring-projects/spring-batch/pull/227)
+- [Universal Image loader](https://github.com/nostra13/Android-Universal-Image-Loader/pull/335)
+- [robolectric](https://github.com/robolectric/robolectric/pull/804)
+- [robolectric](https://github.com/robolectric/robolectric/pull/861)
+- [robolectric](https://github.com/robolectric/robolectric/pull/853)
+
+
+---------
+
 * http://forum.springsource.org/showthread.php?96453-The-cron-expression-quot-0-0-8-10-1-2-3-9-quot-makes-unexpected-schedules-in-Spring-3-0
 * http://forum.springsource.org/showthread.php?55853-SimpleIbatisItemWriter-in-my-project 
 * http://forum.springsource.org/archive/index.php/t-87164.html
