@@ -8,9 +8,7 @@
 - [Flexmark-java](https://github.com/vsch/flexmark-java/pull/310)
 - [spring-framework](https://github.com/spring-projects/spring-framework/pull/22254)
 - [micronaut-spring](https://github.com/micronaut-projects/micronaut-spring/pull/24)
-
-https://github.com/navermaps/maps.js
-
+- [Spring Framework](https://github.com/spring-projects/spring-framework/pull/24197)
 
 ## 2018
 - [openjdk-build](https://github.com/AdoptOpenJDK/openjdk-build/pull/795)
