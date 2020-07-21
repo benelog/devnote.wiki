@@ -1,6 +1,7 @@
 
 ## 2020
 - [Spring Batch](https://github.com/spring-projects/spring-batch/pull/3682)
+- https://github.com/zwbetz-gh/papercss-hugo-theme/pull/5
 
 ## 2019
 - [spring-data-jdbc](https://github.com/spring-projects/spring-data-jdbc/pull/146)
