@@ -23,6 +23,7 @@
 - [tui.editor](https://github.com/nhnent/tui.editor/pull/5)
 - [spring-framework](https://github.com/spring-projects/spring-framework/pull/1065)
 - [spring-framework](https://github.com/spring-projects/spring-framework/pull/1075)
+- [spring-simplejdbcupdate](https://github.com/florentp/spring-simplejdbcupdate/pull/3)
 
 ## 2014
 - [spring-batch](https://github.com/spring-projects/spring-batch/pull/277)
