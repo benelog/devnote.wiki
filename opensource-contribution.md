@@ -1,3 +1,7 @@
+## 2021
+- https://github.com/spring-projects/spring-batch/pull/3831
+- https://github.com/spring-projects/spring-batch/pull/3965
+- https://github.com/spring-projects/spring-framework/pull/27291
 
 ## 2020
 - [Spring Batch](https://github.com/spring-projects/spring-batch/pull/3682)
