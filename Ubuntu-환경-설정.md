@@ -7,6 +7,8 @@
 
 ### zshell
 
+
+    sudo apt install zsh
     curl -L http://install.ohmyz.sh | sh
 
 ( <https://github.com/robbyrussell/oh-my-zsh> 참고 )
