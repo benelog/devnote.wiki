@@ -28,6 +28,8 @@ sudo apt install terminator
 ( <https://github.com/ndbroadbent/scm_breeze> 참고 )
 
 
+## sudo apt install direnv
+
 
 ## Java
 
