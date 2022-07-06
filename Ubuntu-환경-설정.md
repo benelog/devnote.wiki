@@ -60,23 +60,9 @@ https://wiki.ubuntu.com/UEFI/SecureBoot
 
 
 ## Java 개발환경
+https://github.com/AppImage/AppImageKit/wiki/FUSE
 
-### Java8, 9
-
-    sudo add-apt-repository ppa:webupd8team/java
-    sudo apt-get update
-    sudo apt-get install oracle-java8-installer
-    java -version
-
-- http://www.webupd8.org/2012/09/install-oracle-java-8-in-ubuntu-via-ppa.html
-- https://medium.com/@shaaslam/how-to-install-oracle-java-9-in-ubuntu-16-04-671e598f0116
-
-#### 수동설치
-    sudo update-alternatives --install /usr/bin/java java /usr/lib/jvm/jdk1.8.0_31/bin/java 1000
-    sudo update-alternatives --config java
-    sudo update-alternatives --display java
-
-
+## Node.js
 
 ### nvm
 https://trustyoo86.github.io/nodejs/2019/02/18/ubuntu-nvm.html
