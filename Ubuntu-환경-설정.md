@@ -37,6 +37,8 @@ https://blog.benelog.net/installing-jdk.html
 
 ### sdkman
 
+https://sdkman.io/install
+
 ### direnv
 
 
