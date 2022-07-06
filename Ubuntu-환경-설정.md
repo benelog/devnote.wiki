@@ -1,7 +1,4 @@
 
-## Scure Boot
-https://wiki.ubuntu.com/UEFI/SecureBoot
-
 ## GIT 사용환경 ( zshell + scm_breeze )
 
 ### git, gitk
@@ -21,6 +18,28 @@ https://wiki.ubuntu.com/UEFI/SecureBoot
     source ~/.bashrc   # or source ~/.zshrc
 
 ( <https://github.com/ndbroadbent/scm_breeze> 참고 )
+
+
+## curl
+
+## Java
+
+## JDK
+https://blog.benelog.net/installing-jdk.html
+
+
+### sdkman
+
+### direnv
+
+
+---------
+
+## Scure Boot
+https://wiki.ubuntu.com/UEFI/SecureBoot
+
+
+-----------
 
 
 ## Java 개발환경
