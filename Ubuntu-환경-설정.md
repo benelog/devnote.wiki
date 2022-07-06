@@ -1,3 +1,9 @@
+## curl
+
+## terminator
+
+sudo apt install terminator
+
 
 ## GIT 사용환경 ( zshell + scm_breeze )
 
@@ -22,7 +28,6 @@
 ( <https://github.com/ndbroadbent/scm_breeze> 참고 )
 
 
-## curl
 
 ## Java
 
