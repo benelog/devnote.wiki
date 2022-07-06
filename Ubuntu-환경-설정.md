@@ -39,6 +39,12 @@ https://blog.benelog.net/installing-jdk.html
 
 https://sdkman.io/install
 
+sdk install java
+
+ java 17.0.3-tem
+
+
+
 ### direnv
 
 
