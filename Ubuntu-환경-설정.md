@@ -76,6 +76,15 @@ https://trustyoo86.github.io/nodejs/2019/02/18/ubuntu-nvm.html
 ### IntelliJ Community Edition
 <http://www.jetbrains.com/idea/download/> 에서 다운로드 하여 설치
 
+## chrome
+
+wget https://dl.google.com/linux/direct/google-chrome-stable_current_amd64.deb
+
+sudo apt install ./google-chrome-stable_current_amd64.deb
+
+-----
+
+
 ### Android Studio
 ubuntu-developer-tools-center를 이용하여 설치. Ubuntu 14.10부터는 'add-apt-repository'로 저장소 추가를 하지 않아도 됨.
 
