@@ -2,6 +2,10 @@ https://kr.analysisman.com/2018/08/linux-ssh.html
 
 ## curl
 
+## ifconfig
+
+sudo apt install net-tools
+
 ## terminator
 
 sudo apt install terminator
