@@ -2,7 +2,7 @@
 - https://github.com/spring-projects/spring-boot/pull/34596
 
 ## 2022
-- https://github.com/datafaker-net/datafaker/pull/585/files
+- https://github.com/datafaker-net/datafaker/pull/585
 
 ## 2021
 - https://github.com/spring-projects/spring-batch/pull/3831
