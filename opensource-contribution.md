@@ -1,5 +1,6 @@
 ## 2023
 - https://github.com/spring-projects/spring-boot/pull/34596
+- https://github.com/spring-projects/spring-boot/pull/34844
 
 ## 2022
 - https://github.com/datafaker-net/datafaker/pull/585
