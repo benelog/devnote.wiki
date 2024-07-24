@@ -1,6 +1,7 @@
 ## 2024
 - https://github.com/spring-io/dataflow.spring.io/pull/520
 - https://github.com/spring-io/dataflow.spring.io/pull/518
+- https://github.com/spring-projects/spring-data-relational/pull/1840
 
 ## 2023
 - https://github.com/spring-projects/spring-boot/pull/34596
