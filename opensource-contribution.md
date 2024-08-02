@@ -3,6 +3,10 @@
 - https://github.com/spring-io/dataflow.spring.io/pull/518
 - https://github.com/spring-projects/spring-data-relational/pull/1840
 - https://github.com/spring-projects/spring-security/pull/15469
+- https://github.com/spring-projects/spring-framework/pull/33308
+
+https://github.com/search?q=repo%3Aspring-projects%2Fspring-integration%20%22the%20the%22&type=code
+
 
 ## 2023
 - https://github.com/spring-projects/spring-boot/pull/34596
