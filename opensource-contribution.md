@@ -7,6 +7,7 @@
 
 https://github.com/search?q=repo%3Aspring-projects%2Fspring-integration%20%22the%20the%22&type=code
 
+https://github.com/search?q=repo%3Aspring-projects%2Fspring-ai%20%22the%20the%22&type=code
 
 ## 2023
 - https://github.com/spring-projects/spring-boot/pull/34596
