@@ -1,3 +1,6 @@
+## 2025
+* https://github.com/spring-projects/spring-boot/pull/46228
+
 ## 2024
 - https://github.com/spring-io/dataflow.spring.io/pull/520
 - https://github.com/spring-io/dataflow.spring.io/pull/518
