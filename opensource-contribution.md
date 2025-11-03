@@ -1,4 +1,5 @@
 ## 2025
+* https://github.com/spring-projects/spring-batch/pull/5071
 * https://github.com/spring-projects/spring-boot/pull/46228
 
 ## 2024
