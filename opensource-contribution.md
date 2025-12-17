@@ -1,4 +1,6 @@
 ## 2025
+* https://github.com/spring-projects/spring-batch/pull/5140
+* https://github.com/spring-projects/spring-batch/pull/5116
 * https://github.com/spring-projects/spring-batch/pull/5071
 * https://github.com/spring-projects/spring-boot/pull/46228
 
@@ -28,7 +30,6 @@ https://github.com/search?q=repo%3Aspring-projects%2Fspring-data-cassandra%20%22
 https://github.com/search?q=repo%3Aspring-projects%2Fspring-data-rest%20%22the%20the%22&type=code
 
 https://github.com/search?q=repo%3Aspring-projects%2Fspring-amqp%20%22the%20the%22&type=code
-
 
 ## 2023
 - https://github.com/spring-projects/spring-boot/pull/34596
