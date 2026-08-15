@@ -1,10 +1,5 @@
-## 사이트 분리하기
-
-- alogorithm-note
-- jvm-note
-- network-note
-- architecture-note
-- os-note
+## 별도 사이트?
+- alogorithm 관련
 
 ## 메모
 - GC
