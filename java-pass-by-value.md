@@ -13,8 +13,7 @@ http://www.javaservice.net/~java/bbs/read.cgi?m=resource&b=qna2&c=r_p&n=11704004
 
 아래코드의 값을 실행시켜 보시면 아실수 있습니다.
 
-[source,java]
-----
+```java
 public class MyTest3 {
      public static void main(String[] args) {
          StringBuffer sb = new StringBuffer();
@@ -34,7 +33,7 @@ public class MyTest3 {
      }
  
  }
-----
+```
 
 위에서 sb = new StringBuffer() 부분이 있을때와 없을때의 결과를 비교해 보시기 바랍니다.
 
