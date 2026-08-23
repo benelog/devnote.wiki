@@ -123,8 +123,6 @@ public class ReferenceTest {
 
 
 
------------
-
 JavaScript는 모두 call by value라고 하는 주장도 있군요.
 
 https://spoit.tistory.com/30
@@ -141,8 +139,6 @@ https://docstore.mik.ua/orelly/webprog/jscript/ch11_02.htm
 - https://velog.io/@aiden/call-by-value-vs-call-by-reference-feat.-call-by-sharing
 
 
-
-----
 
 
 Java는 Call by Value만 있다고 저는 생각하고 제임스 고슬링도 그렇게 책에서 언급한적이 있었다고합니다.
