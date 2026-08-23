@@ -57,8 +57,11 @@ for(int i = 0; i < 10; i++) {
 하지만 매번 반복 주기마다 새로운 StringBuilder 객체를 생성하고 `toString()` 메서드를 호출해서 다시 String을 생성한다.
 
 참고로 역컴파일 도구의 옵션에 따라서는 가급적 원래의 소스와 비슷하게 역컴파일을 해서 결과가 다르게 나올 수도 있다.
+cfr 이라는 디컴파일러도 그런 경우다.
+http://www.benf.org/other/cfr/stringbuilder-vs-concatenation.html
+
 바이트 코드를 확인해보는 것이 정확하다.
-이에 대해서는 https://yobi.navercorp.com/common_share/posts/1392#1575966540652 를 참조한다.
+
 
 Java9부터는 최적화 방식이 완전히 달라졌다.
 InvokeDynamic을 이용해서 이미 컴파일된 코드라도 JDK버전업에 따른 최적화 여지를 더 남겨두었다.
