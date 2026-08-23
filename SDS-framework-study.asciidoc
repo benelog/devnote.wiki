@@ -1,5 +1,7 @@
 = 프레임웍 공부모임
 
+NOTE: 이 페이지는 https://wiki.benelog.net/SDS-%ED%94%84%EB%A0%88%EC%9E%84%EC%9B%8D-%EA%B3%B5%EB%B6%80%EB%AA%A8%EC%9E%84.html[Benelog's Wiki - SDS 프레임웍 공부모임]으로 이전되었습니다.
+
 ==== 1차모임
 *   일시 :  2006/12/20 (수) 20:00 ~
 *   내용 :  /pages/147564[Systemier 프레임웍의 소개와 적용사례] - 권혁민 책임님
