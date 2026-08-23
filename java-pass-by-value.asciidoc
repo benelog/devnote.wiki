@@ -92,8 +92,6 @@ https://www.facebook.com/tobyilee/posts/10222585502760852
 ----
 
 
---------
-
 
 ```java
 public class ReferenceTest {
@@ -117,7 +115,6 @@ public class ReferenceTest {
 	}
 }
 ```
---------
 
 -"World"가 나온다고 말하면 틀린 대답입니다.
 - x1,y2가 안 바뀌어서 "Hello"가 나온다고 대답하면 그렇다면 왜 Java에서 객체타입은 call by reference로 전달된다고 생각하는지 물어볼 수 있습니다.
@@ -177,9 +174,6 @@ https://www.facebook.com/tobyilee/posts/10222585502760852
 > call by reference가 오래 전에는 call by name이라고도 했다고 하는데, 포트란 알골 시절에. 
 Rust를 해보면 새로운 개념의 인자 전달 방식이 등장하는데. 아 머리야.
 
-
-
----------
 
 윗댓글에 이어서 보충하면,  'Java는 primitive type 변수는 call by value로 동작하고 객체를 가리키는 변수는 call by reference로 동작한다'는 정답은 아니라고 저는 생각합니다. 어떻게 동작하는지 알고 있는 가능성은 높으니 부분 점수 정도는 줄만합니다.
 
